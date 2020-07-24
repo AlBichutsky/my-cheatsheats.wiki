@@ -5,7 +5,7 @@ pip install --proxy http://user:password@server:port <packet>
 
 ### How to install package with `pip` localy in Windows 10:
 
-1. Download Python packages from the Python Package Index (PyPI) - https://pypi.org/.  
+1. Download Python <packet> from the Python Package Index (PyPI) - https://pypi.org/.  
 2. Let's run:  
 ```
 py -3 -m pip install <package>.tar.gz
