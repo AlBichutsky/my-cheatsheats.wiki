@@ -1,9 +1,9 @@
-### How to run pip install through proxy in Windows
+### How to run `pip install` through proxy in Windows
 ```
 pip install --proxy http://user:password@server:port <packet>
 ```
 
-### How to install package with pip localy in Windows 10:
+### How to install package with `pip` localy in Windows 10:
 
 1. Download Python packages from the Python Package Index (PyPI) - https://pypi.org/.  
 2. Let's run:  
